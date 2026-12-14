@@ -1,0 +1,26 @@
+# Secrets & credentials (NEVER commit)
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+
+# Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Mock & temporary files
+poke-and-wait/tests/mock/mock_events.jsonl
+poke-and-wait/tests/mock/out/
+poke-and-wait/data/dry_run_*
+*.tmp
+*.bak
+
+# OS / Editor
+.DS_Store
+Thumbs.db
